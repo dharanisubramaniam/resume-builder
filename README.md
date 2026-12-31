@@ -1,3 +1,4 @@
+# resume-builder
 # AI Resume Builder
 
 A Streamlit app that turns your details into a PDF resume, with AI help to rewrite experience notes.
