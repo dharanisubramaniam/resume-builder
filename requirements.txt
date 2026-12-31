@@ -1,0 +1,6 @@
+streamlit
+fpdf2
+groq
+pypdf
+python-docx
+pypdfium2
